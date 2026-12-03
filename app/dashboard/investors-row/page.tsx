@@ -1,4 +1,4 @@
-﻿import Link from "next/link";
+import Link from "next/link";
 import { redirect } from "next/navigation";
 import { createClient } from "../../../lib/supabase/server";
 
@@ -41,7 +41,7 @@ export default async function InvestorsRowPage() {
               alt="Investor's Row"
               className="service-sbs-logo"
             />
-            <h1>Save $70 on your asset fee</h1>
+            <h1>Get $100 in Transaction Fees Waived</h1>
           </div>
         </section>
 
@@ -68,12 +68,12 @@ export default async function InvestorsRowPage() {
 
           <div className="service-rate-row">
             <span>Standard Rate</span>
-            <strong>$195 asset fee</strong>
+            <strong>$100 buy/sell fee</strong>
           </div>
 
           <div className="service-rate-row">
             <span>Investor&apos;s Pro Rate</span>
-            <strong className="service-blue">$125 asset fee</strong>
+            <strong className="service-blue">$0 buy/sell fee</strong>
           </div>
 
           <div className="service-rate-row">
@@ -132,10 +132,9 @@ export default async function InvestorsRowPage() {
         </section>
 
         <section className="service-cta">
-          <h2>Ready to put your reduced fee to work?</h2>
+          <h2>Ready to put your member benefit to work?</h2>
           <p>
-            Whether you&apos;re ready to fund with your reduced asset
-            fee or have a question, our team can walk you through
+            Whether you&apos;re ready to fund with your waived transaction fee or have a question, our team can walk you through
             the investing process from start to finish.
           </p>
           <a

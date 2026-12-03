@@ -11,15 +11,7 @@ export default async function Login({
   return (
     <div className="auth-shell">
       <div className="auth-side">
-        <div className="brand">
-          <span
-            className="brand-mark"
-            style={{ borderColor: "#a8cf45", color: "#a8cf45" }}
-          >
-            IRA
-          </span>
-          <span>IRA CLUB</span>
-        </div>
+        <div className="brand"><img src="/member-assets/ira-club-logo.png" alt="IRA Club" className="official-ira-logo" /></div>
 
         <h1>Welcome back.</h1>
 

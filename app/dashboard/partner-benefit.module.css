@@ -14,7 +14,7 @@
 .support { background: #f1f3f4; padding: 24px; }
 .support ul { padding-left: 22px; list-style: disc; }
 .support li { margin: 12px 0; }
-.button { display: inline-block; padding: 14px 22px; background: #42b9ed; color: #093345; font-weight: 700; text-decoration: none; margin-bottom: 24px; }
+.button { display: inline-block; padding: 14px 22px; background: #02A1DD; color: #093345; font-weight: 700; text-decoration: none; margin-bottom: 24px; }
 
 /* Partner-specific themes */
 .aic .hero h1, .aic .section h2, .aic .support h2 { color: #233047; }
@@ -24,7 +24,7 @@
 .aic .rateDetails { background: #233047; color: white; padding: 24px; }
 .aic .rateDetails h2, .aic .free { color: #93c5fd; }
 .anderson .hero h1, .anderson .section h2, .anderson .support h2 { color: #000000; }
-.anderson .button { background: #42b9ed; color: #000000; }
+.anderson .button { background: #02A1DD; color: #000000; }
 .button:focus-visible { outline: 3px solid #233047; outline-offset: 3px; }
 
 .team { margin: 32px 0; }

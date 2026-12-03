@@ -5,9 +5,9 @@ import { useRef } from "react";
 const benefits = [
   {
     name: "Investor's Row",
-    offer: "$70 Off Your Asset Fee",
+    offer: "Get $100 in Transaction Fees Waived",
     description:
-      "Discounted access to Investor's Row for browsing alternative asset opportunities for inspiration.",
+      "Get $100 in transaction fees waived and explore alternative investment opportunities through Investor's Row.",
     logo: "/member-assets/investors-row.png",
     href: "/dashboard/investors-row",
   },
@@ -20,20 +20,20 @@ const benefits = [
     href: "/dashboard/sbs",
   },
   {
-    name: "iFlip",
-    offer: "Additional SmartFolios Access For Free",
-    description:
-      "Exclusive access to additional SmartFolio options not available to most.",
-    logo: "/member-assets/iflip.png",
-    href: "#",
-  },
-  {
     name: "CapitalQuest",
     offer: "Free Due Diligence with CapitalQuest",
     description:
       "Investor's Pro members get access to CapitalQuest's AI-assisted due diligence tools to support their independent evaluation of alternative investment opportunities.",
     logo: "/member-assets/capitalquest.jpg",
     href: "/dashboard/capitalquest",
+  },
+  {
+    name: "iFlip",
+    offer: "Additional SmartFolios Access For Free",
+    description:
+      "Exclusive access to additional SmartFolio options not available to most.",
+    logo: "/member-assets/iflip.png",
+    href: "#",
   },
   {
     "name": "Anderson Advisors",
@@ -48,6 +48,14 @@ const benefits = [
     "description": "Explore alternative investments through collective purchasing power, collaborative due diligence, and data-driven investment research.",
     "logo": "/member-assets/alternative-investing-club.png",
     "href": "/dashboard/alternative-investing-club"
+  },
+  {
+    name: "Unbroken Investing",
+    offer: "Wealth Creation Council",
+    description:
+      "Connect with experienced investors and business owners, explore wealth-building strategies, and gain new perspectives through collaborative discussions.",
+    logo: "/member-assets/unbroken-investing.png",
+    href: "/dashboard/unbroken-investing",
   },
 ];
 

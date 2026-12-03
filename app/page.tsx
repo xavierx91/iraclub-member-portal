@@ -13,11 +13,10 @@ export default function Home() {
         <section className="hero">
           <div className="container hero-grid">
             <div>
-              <div className="eyebrow">Exclusive Client Membership</div>
-              <h1>More value. More access. One simple membership.</h1>
+              <div className="eyebrow">Investor&apos;s Pro Membership</div>
+              <h1>Built for Members Who Want More</h1>
               <p>
-                Join a dedicated client experience designed to make it easy to access
-                your paid services, member resources and support in one secure place.
+                Add hundreds in value to your membership with exclusive tools, expert resources, and more support for your self-directed strategy for only $299/year.
               </p>
               <div className="hero-buttons">
                 <Link className="btn btn-primary" href="/signup">Become a Member</Link>
@@ -94,7 +93,7 @@ export default function Home() {
 
       <footer className="footer">
         <div className="container footer-inner">
-          <div className="brand"><span className="brand-mark">IRA</span><span>IRA CLUB</span></div>
+          <div className="brand"><img src="/member-assets/ira-club-logo.png" alt="IRA Club" className="official-ira-logo" /></div>
           <small>© {new Date().getFullYear()} IRA Club. All rights reserved.</small>
         </div>
       </footer>

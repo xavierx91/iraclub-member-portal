@@ -25,31 +25,17 @@ type MemberEvent = {
 const events: MemberEvent[] = [
   {
     id: 1,
-    month: "SEP",
-    day: "11",
+    month: "JAN",
+    day: "TBD",
     title: "REI Kickstart Summit with Aaron Adams",
     type: "Livestream",
-    location: "12PM CT",
+    location: "January 2027 - Time TBD",
     description:
       "This livestream event covers everything from property selection and acquisition to effective property management and tenant screening.",
     price: "FREE",
     rate: "Free for members",
     categories: ["Free", "Livestream"],
-    href: "#",
-  },
-  {
-    id: 2,
-    month: "OCT",
-    day: "09",
-    title: "Idaho REICON",
-    type: "In Person",
-    location: "Boise, ID",
-    description:
-      "Join Idaho's real estate community for a full day of networking, education and deal-making.",
-    price: "$99",
-    rate: "Member rate",
-    categories: ["Member Rate", "In Person"],
-    href: "#",
+    href: "https://alpinecapitalsolutions.com/event/the-rei-real-estate-investing-kickstart-summit-with-aaron-adams/",
   },
 ];
 
@@ -119,7 +105,7 @@ export default function EventsClient() {
                 <strong>{event.price}</strong>
                 <span>{event.rate}</span>
 
-                <a href={event.href}>
+                <a href={event.href} target="_blank" rel="noopener noreferrer">
                   Register
                 </a>
               </div>

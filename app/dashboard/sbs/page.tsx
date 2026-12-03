@@ -1,4 +1,4 @@
-﻿import { redirect } from "next/navigation";
+import { redirect } from "next/navigation";
 import Link from "next/link";
 import { createClient } from "../../../lib/supabase/server";
 
@@ -72,6 +72,16 @@ export default async function SBSPage() {
         <section className="service-intro">
           <div className="service-intro-main">
             <img className="service-sbs-logo" src="/member-assets/sbs.png" alt="IRA Club SBS" />
+            <div style={{ marginTop: 12, marginBottom: 12 }}>
+              <a
+                href="https://iraclubsbs.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ color: "#02A1DD", fontWeight: 600 }}
+              >
+                iraclubsbs.com
+              </a>
+            </div>
             <h1>Save 50% on your small business plan</h1>
           </div>
           <button className="service-outline-button" disabled title="Webinar coming soon">
@@ -108,7 +118,14 @@ export default async function SBSPage() {
           <h2>Member Rate Details</h2>
           <div className="service-rate-row"><span>Standard Rate</span><strong>Set by Plan Tier</strong></div>
           <div className="service-rate-row"><span>Investor&apos;s Pro Rate</span><strong className="service-blue">50% off all plans</strong></div>
-          <div className="service-rate-row"><span>Redeem</span><span className="service-pending">Schedule a Discovery Call — Coming Soon</span></div>
+          <div className="service-rate-row"><span>Redeem</span><a
+              href="https://calendly.com/d/cwkt-39v-3bc/small-business-discovery-call"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="service-contact-button"
+            >
+              Schedule a Discovery Call
+            </a></div>
         </section>
 
         <section className="service-pricing">
@@ -138,7 +155,14 @@ export default async function SBSPage() {
             A plan consultant will confirm which plan type and tier fit your
             business, then apply your 50% Investor&apos;s Pro rate.
           </p>
-          <button disabled>Schedule a Discovery Call — Coming Soon</button>
+          <a
+              href="https://calendly.com/d/cwkt-39v-3bc/small-business-discovery-call"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="service-contact-button"
+            >
+              Schedule a Discovery Call
+            </a>
         </section>
       </main>
     </div>

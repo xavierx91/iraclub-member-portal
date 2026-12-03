@@ -80,7 +80,7 @@ export default async function CapitalQuestPage() {
               <a href="mailto:Cynthia.davis@pitchtank.ai" className="service-contact-button">
                 CONNECT WITH CYNTHIA
               </a>
-              <p><a href="mailto:Cynthia.davis@pitchtank.ai">Cynthia.davis@pitchtank.ai</a></p>
+
             </div>
           </div>
         </section>
