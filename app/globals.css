@@ -2737,3 +2737,436 @@ h1 {
         transform: scale(1.8);
     }
 }
+
+
+/* PHASE 4B PASSWORD FIELDS */
+
+.auth-card .field input {
+    border-radius: 0;
+    box-sizing: border-box;
+}
+
+.signup-password-wrap {
+    position: relative;
+    width: 100%;
+}
+
+.signup-password-wrap input {
+    padding-right: 54px !important;
+}
+
+.signup-password-toggle {
+    position: absolute;
+    top: 50%;
+    right: 4px;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #526675;
+    cursor: pointer;
+}
+
+.signup-password-toggle:hover {
+    color: #02a1dd;
+}
+
+.signup-password-toggle:focus-visible {
+    outline: 2px solid #02a1dd;
+    outline-offset: -3px;
+}
+
+.signup-password-hint,
+.signup-password-match,
+.signup-password-mismatch {
+    font-size: 12px;
+    line-height: 1.5;
+    margin: 6px 0 0;
+}
+
+.signup-password-hint {
+    color: var(--muted);
+}
+
+.signup-password-match {
+    color: #167044;
+}
+
+.signup-password-mismatch {
+    color: #a12626;
+}
+
+.signup-password-wrap input[aria-invalid="true"] {
+    border-color: #a12626;
+}
+
+/* PHASE 4C HOMEPAGE BENEFITS */
+
+.homepage-benefits-grid {
+    align-items: stretch;
+}
+
+.homepage-benefit-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 28px;
+    border: 1px solid var(--line);
+    background: #ffffff;
+    border-radius: 0;
+    text-align: left;
+}
+
+.homepage-benefit-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100px;
+    margin-bottom: 24px;
+}
+
+.homepage-benefit-logo img {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 85px;
+    object-fit: contain;
+}
+
+.homepage-benefit-card h3 {
+    color: var(--navy);
+    font-size: 22px;
+    line-height: 1.35;
+    margin: 0 0 14px;
+}
+
+.homepage-benefit-card p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.65;
+    margin: 0;
+}
+
+.homepage-enroll {
+    display: flex;
+    justify-content: center;
+    margin-top: 32px;
+}
+
+.homepage-enroll .btn {
+    border-radius: 0;
+    text-align: center;
+}
+
+#how-it-works .step-number {
+    border-radius: 0 !important;
+}
+
+@media (max-width: 768px) {
+    .homepage-benefits-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .homepage-benefit-card {
+        padding: 24px;
+    }
+
+    .homepage-enroll .btn {
+        width: 100%;
+        max-width: 360px;
+    }
+}
+
+/* AIC RATE PANEL SPACING */
+
+.aic-rate-panel .service-rate-row {
+    display: grid;
+    grid-template-columns: minmax(0, 36%) minmax(0, 1fr);
+    align-items: start;
+    column-gap: 24px;
+    padding-top: 14px;
+    padding-bottom: 14px;
+    line-height: 1.5;
+}
+
+.aic-rate-panel .service-rate-row > :first-child {
+    text-align: left;
+    min-width: 0;
+}
+
+.aic-rate-panel .service-rate-row > :last-child {
+    text-align: right;
+    min-width: 0;
+    overflow-wrap: break-word;
+}
+
+@media (max-width: 600px) {
+    .aic-rate-panel .service-rate-row {
+        grid-template-columns: minmax(0, 1fr);
+        row-gap: 6px;
+        padding-top: 12px;
+        padding-bottom: 12px;
+    }
+
+    .aic-rate-panel .service-rate-row > :last-child {
+        text-align: left;
+    }
+
+    .aic-rate-panel .service-contact-button {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+/* UNBROKEN RATE PANEL SPACING */
+
+.unbroken-rate-panel .service-rate-row {
+    display: grid;
+    grid-template-columns: minmax(0, 36%) minmax(0, 1fr);
+    align-items: center;
+    column-gap: 24px;
+    padding-top: 14px;
+    padding-bottom: 14px;
+    line-height: 1.5;
+}
+
+.unbroken-rate-panel .service-rate-row > :first-child {
+    text-align: left;
+    min-width: 0;
+}
+
+.unbroken-rate-panel .service-rate-row > :last-child {
+    text-align: right;
+    min-width: 0;
+    overflow-wrap: break-word;
+}
+
+@media (max-width: 600px) {
+    .unbroken-rate-panel .service-rate-row {
+        grid-template-columns: minmax(0, 1fr);
+        row-gap: 8px;
+        padding-top: 12px;
+        padding-bottom: 12px;
+    }
+
+    .unbroken-rate-panel .service-rate-row > :last-child {
+        text-align: left;
+    }
+
+    .unbroken-rate-panel .service-contact-button {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+/* ALT BRIDGE GROUP BRANDING */
+
+.alt-bridge-page {
+    font-family: var(--alt-bridge-body), Arial, sans-serif;
+    color: #1c1f24;
+}
+
+.alt-bridge-page h1,
+.alt-bridge-page h2,
+.alt-bridge-page h3 {
+    font-family: var(--alt-bridge-heading), Georgia, serif;
+    font-weight: 700;
+    color: #0b1f33;
+}
+
+.alt-bridge-page .service-intro {
+    border-bottom: 4px solid #243c36;
+}
+
+.alt-bridge-page .service-intro-main {
+    gap: 28px;
+    align-items: center;
+    min-width: 0;
+}
+
+.alt-bridge-logo-block {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-shrink: 0;
+    max-width: 100%;
+}
+
+.alt-bridge-logo {
+    width: 180px;
+    max-width: 100%;
+    height: 110px;
+    object-fit: contain;
+}
+
+.alt-bridge-logo-block a {
+    margin-top: 12px;
+    margin-bottom: 12px;
+    color: #243c36;
+    font-weight: 600;
+}
+
+.alt-bridge-page .service-intro h1 {
+    color: #0b1f33;
+    min-width: 0;
+}
+
+.alt-bridge-rate-panel {
+    background: #f7f9fb;
+    border-top: 4px solid #243c36;
+}
+
+.alt-bridge-rate-panel h2 {
+    color: #243c36;
+}
+
+.alt-bridge-rate-panel .service-rate-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    column-gap: 24px;
+    padding-top: 14px;
+    padding-bottom: 14px;
+    line-height: 1.5;
+}
+
+.alt-bridge-rate-panel .service-rate-row strong {
+    color: #243c36;
+    text-align: right;
+}
+
+.alt-bridge-page .alt-bridge-contact-button {
+    background: #243c36;
+    border-color: #243c36;
+    color: #ffffff;
+    border-radius: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.alt-bridge-page .alt-bridge-contact-button:hover {
+    background: #0b1f33;
+    border-color: #0b1f33;
+    color: #ffffff;
+}
+
+.alt-bridge-page .service-footer {
+    background: #f7f9fb;
+    color: #1c1f24;
+    border-top: 1px solid #243c36;
+}
+
+@media (max-width: 600px) {
+    .alt-bridge-page .service-intro,
+    .alt-bridge-page .service-intro-main {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+    }
+
+    .alt-bridge-rate-panel .service-rate-row {
+        grid-template-columns: minmax(0, 1fr);
+        row-gap: 6px;
+    }
+
+    .alt-bridge-rate-panel .service-rate-row strong {
+        text-align: left;
+    }
+
+    .alt-bridge-page .alt-bridge-contact-button {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* ROBERT HALL PARTNER STYLING */
+
+.robert-hall-page .service-intro-main {
+    gap: 28px;
+    align-items: center;
+    min-width: 0;
+}
+
+.robert-hall-logo-block {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-shrink: 0;
+    max-width: 100%;
+}
+
+.robert-hall-logo {
+    width: 180px;
+    max-width: 100%;
+    height: 110px;
+    object-fit: contain;
+}
+
+.robert-hall-logo-block a {
+    margin-top: 12px;
+    margin-bottom: 12px;
+    color: #02A1DD;
+    font-weight: 600;
+}
+
+.robert-hall-rate-panel .service-rate-row {
+    display: grid;
+    grid-template-columns: minmax(0, 36%) minmax(0, 1fr);
+    align-items: center;
+    column-gap: 24px;
+    padding-top: 14px;
+    padding-bottom: 14px;
+    line-height: 1.5;
+}
+
+.robert-hall-rate-panel .service-rate-row > :last-child {
+    min-width: 0;
+    text-align: right;
+    overflow-wrap: break-word;
+}
+
+.robert-hall-rate-panel .robert-hall-redeem-button {
+    background: #111111;
+    border: 1px solid #111111;
+    color: #ffffff;
+    border-radius: 0;
+    padding: 12px 16px;
+    font: inherit;
+    font-weight: 700;
+    white-space: normal;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.robert-hall-rate-panel .robert-hall-redeem-button:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+    .robert-hall-page .service-intro,
+    .robert-hall-page .service-intro-main {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+    }
+
+    .robert-hall-rate-panel .service-rate-row {
+        grid-template-columns: minmax(0, 1fr);
+        row-gap: 8px;
+    }
+
+    .robert-hall-rate-panel .service-rate-row > :last-child {
+        text-align: left;
+    }
+
+    .robert-hall-rate-panel .robert-hall-redeem-button {
+        width: 100%;
+    }
+}

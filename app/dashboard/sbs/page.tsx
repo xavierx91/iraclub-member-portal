@@ -71,16 +71,27 @@ export default async function SBSPage() {
       <main className="pro-shell service-content">
         <section className="service-intro">
           <div className="service-intro-main">
-            <img className="service-sbs-logo" src="/member-assets/sbs.png" alt="IRA Club SBS" />
-            <div style={{ marginTop: 12, marginBottom: 12 }}>
-              <a
-                href="https://iraclubsbs.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                style={{ color: "#02A1DD", fontWeight: 600 }}
-              >
-                iraclubsbs.com
-              </a>
+            <div style={{
+              display: "flex",
+              flexDirection: "column",
+              alignItems: "flex-start",
+              flexShrink: 0
+            }}>
+              <img
+                className="service-sbs-logo"
+                src="/member-assets/sbs.png"
+                alt="IRA Club SBS"
+              />
+              <div style={{ marginTop: 12, marginBottom: 12 }}>
+                <a
+                  href="https://iraclubsbs.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{ color: "#02A1DD", fontWeight: 600 }}
+                >
+                  iraclubsbs.com
+                </a>
+              </div>
             </div>
             <h1>Save 50% on your small business plan</h1>
           </div>

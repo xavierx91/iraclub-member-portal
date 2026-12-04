@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { signUp } from "./actions";
+import PasswordFields from "./PasswordFields";
 
 export default async function Signup({ searchParams }: { searchParams: Promise<{ error?: string }> }) {
   const params = await searchParams;
@@ -18,7 +19,7 @@ export default async function Signup({ searchParams }: { searchParams: Promise<{
           {params.error && <div className="form-error">{params.error}</div>}
           <div className="field"><label>Full name</label><input name="fullName" required autoComplete="name" /></div>
           <div className="field"><label>Email address</label><input type="email" name="email" required autoComplete="email" /></div>
-          <div className="field"><label>Password</label><input type="password" name="password" minLength={8} required autoComplete="new-password" /></div>
+          <PasswordFields />
           <button className="btn btn-primary w-full" type="submit">Create Account & Continue to Payment</button>
           <p className="muted" style={{fontSize:13,marginTop:18}}>Payment is processed securely by Stripe. Your site never stores card numbers.</p>
         </form>

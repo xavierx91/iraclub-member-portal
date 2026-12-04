@@ -16,6 +16,14 @@ export async function signUp(formData: FormData) {
     ));
   }
 
+  const confirmPassword = String(formData.get("confirmPassword") || "");
+
+  if (!confirmPassword || password !== confirmPassword) {
+    redirect("/signup?error=" + encodeURIComponent(
+      "Passwords do not match. Please confirm your password."
+    ));
+  }
+
   const supabase = await createClient();
   const { data, error } = await supabase.auth.signUp({
     email,

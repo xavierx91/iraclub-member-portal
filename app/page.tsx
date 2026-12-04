@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Header from "../components/Header";
+import { benefits } from "./components/benefits-data";
 
 export default function Home() {
   const serviceName = process.env.NEXT_PUBLIC_SERVICE_NAME || "Investor's Pro Membership";
@@ -39,16 +40,32 @@ export default function Home() {
           <div className="container">
             <div className="section-title">
               <div className="eyebrow">Featured Benefits</div>
-              <h2>A cleaner way to serve your paid clients.</h2>
+              <h2>Exclusive benefits built for investors.</h2>
               <p>
-                This first version is built as a standalone paid-client portal. It can
-                grow later without connecting to Salesforce or InnoTrust.
+                Explore a few of the exclusive savings, tools,
+                and resources available to Investor&apos;s Pro members.
               </p>
             </div>
-            <div className="grid-3">
-              <div className="feature"><h3>Secure Member Login</h3><p>Clients create their account and securely sign in to their private member area.</p></div>
-              <div className="feature"><h3>Automatic Paid Access</h3><p>Stripe confirms successful payment before membership access is activated.</p></div>
-              <div className="feature"><h3>Member Dashboard</h3><p>Give paying clients access to resources, links, downloads, instructions and support.</p></div>
+
+            <div className="grid-3 homepage-benefits-grid">
+              {benefits.slice(0, 3).map((benefit) => (
+                <article
+                  className="homepage-benefit-card"
+                  key={benefit.name}
+                >
+                  <div className="homepage-benefit-logo">
+                    <img src={benefit.logo} alt={benefit.name} />
+                  </div>
+                  <h3>{benefit.offer}</h3>
+                  <p>{benefit.description}</p>
+                </article>
+              ))}
+            </div>
+
+            <div className="homepage-enroll">
+              <Link className="btn btn-primary" href="/signup">
+                Enroll to see all benefits
+              </Link>
             </div>
           </div>
         </section>
@@ -57,12 +74,36 @@ export default function Home() {
           <div className="container">
             <div className="section-title">
               <div className="eyebrow">How It Works</div>
-              <h2>From signup to access in three steps.</h2>
+              <h2>Unlock your benefits in three simple steps.</h2>
             </div>
+
             <div className="grid-3">
-              <div className="step"><div className="step-number">1</div><h3>Create an account</h3><p>The client signs up using their name, email and password.</p></div>
-              <div className="step"><div className="step-number">2</div><h3>Complete payment</h3><p>The client is sent to secure Stripe Checkout to pay for the service.</p></div>
-              <div className="step"><div className="step-number">3</div><h3>Access is activated</h3><p>Stripe's payment confirmation updates the member's access automatically.</p></div>
+              <div className="step">
+                <div className="step-number">1</div>
+                <h3>Create your account</h3>
+                <p>
+                  Sign up for Investor&apos;s Pro by creating
+                  your secure personal login.
+                </p>
+              </div>
+
+              <div className="step">
+                <div className="step-number">2</div>
+                <h3>Become a member</h3>
+                <p>
+                  Complete your $299 annual membership
+                  payment through our secure checkout.
+                </p>
+              </div>
+
+              <div className="step">
+                <div className="step-number">3</div>
+                <h3>Explore your benefits</h3>
+                <p>
+                  Log in to your member dashboard to discover
+                  exclusive savings, resources, and partner benefits.
+                </p>
+              </div>
             </div>
           </div>
         </section>

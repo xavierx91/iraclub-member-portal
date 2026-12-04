@@ -30,11 +30,36 @@ export default async function AlternativeInvestingClubPage() {
 
       <main className="pro-shell service-content">
         <section className="service-intro">
-          <div>
-            <img className="service-capital-logo" src="/member-assets/alternative-investing-club.png" alt="Alternative Investing Club" />
-            <div><a href="https://alternativeinvestingclub.com/" target="_blank" rel="noopener noreferrer">alternativeinvestingclub.com</a></div>
+          <div className="service-intro-main">
+            <div style={{
+              display: "flex",
+              flexDirection: "column",
+              alignItems: "flex-start",
+              flexShrink: 0
+            }}>
+              <img
+                className="service-capital-logo"
+                src="/member-assets/alternative-investing-club.png"
+                alt="Alternative Investing Club"
+              />
+              <div style={{ marginTop: 12, marginBottom: 12 }}>
+                <a
+                  href="https://alternativeinvestingclub.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{ color: "#02A1DD", fontWeight: 600 }}
+                >
+                  alternativeinvestingclub.com
+                </a>
+              </div>
+            </div>
+            <h1>
+              Get Full Access to Alternative Investing Club (A $588 Value) FREE
+            </h1>
           </div>
-          <button className="service-outline-button" disabled>VIEW WEBINAR — COMING SOON</button>
+          <button className="service-outline-button" disabled>
+            VIEW WEBINAR — COMING SOON
+          </button>
         </section>
 
         <section className="service-overview">
@@ -44,18 +69,71 @@ export default async function AlternativeInvestingClubPage() {
 
         <section className="service-overview">
           <h2>How Alternative Investing Club Supports IRA Club Members</h2>
-          <ul>{["Expand access to private market investments through collective purchasing power and institutional-level investment opportunities.", "Strengthen your due diligence with collaborative research evaluating sponsors, assets, financial structures, and potential risks.", "Explore diversification beyond traditional markets through private debt, cash-flowing commercial real estate, and other asset-backed investments."].map((point) => <li key={point}>{point}</li>)}</ul>
+          <ul>
+            <li>
+              Access 200+ recorded expert sessions, community discussions,
+              and a network of trusted financial professionals experienced
+              in alternative investments.
+            </li>
+            <li>
+              Explore curated deal flow, participate in deal clinics,
+              and connect with other passive investors to evaluate
+              potential opportunities.
+            </li>
+            <li>
+              Strengthen your investment research through collaborative
+              group due diligence, educational resources, and dedicated
+              investor meetings.
+            </li>
+          </ul>
         </section>
 
-        <section className="service-rate-panel">
+        <section className="service-rate-panel aic-rate-panel">
           <h2>Member Rate Details</h2>
-          <div className="service-rate-row"><span>Standard Rate</span><strong>Details coming soon</strong></div>
-          <div className="service-rate-row"><span>Investor&apos;s Pro Rate</span><strong className="service-blue">Details coming soon</strong></div>
+
           <div className="service-rate-row">
-            <span>Redeem</span>
-            <span className="service-pending">Member benefit details coming soon</span>
+            <span>Standard Rate</span>
+            <strong>$588</strong>
           </div>
 
+          <div className="service-rate-row">
+            <span>Investor&apos;s Pro Rate</span>
+            <strong className="service-blue">FREE</strong>
+          </div>
+
+          <div className="service-rate-row">
+            <span>Discount applies to</span>
+            <strong>
+              Investors who complete the pre-qualification form
+              for Premium Membership.
+            </strong>
+          </div>
+
+          <div className="service-rate-row">
+            <span>Redeem</span>
+            <strong>Complete pre-qualification form</strong>
+          </div>
+
+          <div style={{ marginTop: 20 }}>
+            <a
+              href="https://alternativeinvestingclub.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="service-contact-button"
+              style={{
+                backgroundColor: "#111111",
+                borderColor: "#111111",
+                color: "#ffffff",
+                borderRadius: 0,
+                textAlign: "center",
+                whiteSpace: "normal",
+                maxWidth: "100%",
+                boxSizing: "border-box"
+              }}
+            >
+              COMPLETE PRE-QUALIFICATION FORM
+            </a>
+          </div>
         </section>
 
         <section className="service-contact">
@@ -64,7 +142,7 @@ export default async function AlternativeInvestingClubPage() {
             <img src="/member-assets/aic-micy.jpg" alt="Micy Liu" style={{ width: "200px", maxWidth: "100%", height: "200px", objectFit: "cover" }} />
             <div>
               <h3>Micy Liu</h3>
-              <p>Partner, Alternative Investing Club</p><p><a href="tel:+14793328775">479-332-8775</a></p><p><a href="mailto:micy@alternativeinvestingclub.com">micy@alternativeinvestingclub.com</a></p>
+              <p>Partner, Alternative Investing Club</p><p><a href="tel:+14793328775">479-332-8775</a></p>
               <a href="mailto:micy@alternativeinvestingclub.com" className="service-contact-button">
                 CONNECT WITH MICY
               </a>

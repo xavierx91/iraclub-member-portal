@@ -32,7 +32,16 @@ export default async function CapitalQuestPage() {
         <section className="service-intro">
           <div>
             <img className="service-capital-logo" src="/member-assets/capitalquest.jpg" alt="CapitalQuest" />
-            <div className="service-pending">Website link coming soon</div>
+            <div style={{ marginTop: 12 }}>
+              <a
+                href="https://www.capitalquest.ai/"
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ color: "#02A1DD", fontWeight: 600 }}
+              >
+                www.capitalquest.ai
+              </a>
+            </div>
           </div>
           <button className="service-outline-button" disabled>VIEW WEBINAR — COMING SOON</button>
         </section>

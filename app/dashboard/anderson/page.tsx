@@ -30,11 +30,36 @@ export default async function AndersonPage() {
 
       <main className="pro-shell service-content">
         <section className="service-intro">
-          <div>
-            <img className="service-capital-logo" src="/member-assets/anderson.png" alt="Anderson Advisors" />
-            <div><a href="https://www.andersonadvisors.com/" target="_blank" rel="noopener noreferrer">www.andersonadvisors.com</a></div>
+          <div className="service-intro-main">
+            <div style={{
+              display: "flex",
+              flexDirection: "column",
+              alignItems: "flex-start",
+              flexShrink: 0
+            }}>
+              <img
+                className="service-capital-logo"
+                src="/member-assets/anderson.png"
+                alt="Anderson Advisors"
+              />
+              <div style={{ marginTop: 12, marginBottom: 12 }}>
+                <a
+                  href="https://www.andersonadvisors.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{ color: "#02A1DD", fontWeight: 600 }}
+                >
+                  www.andersonadvisors.com
+                </a>
+              </div>
+            </div>
+            <h1>
+              Free Strategy Session with an Anderson Advisors Advisor
+            </h1>
           </div>
-          <button className="service-outline-button" disabled>VIEW WEBINAR — COMING SOON</button>
+          <button className="service-outline-button" disabled>
+            VIEW WEBINAR — COMING SOON
+          </button>
         </section>
 
         <section className="service-overview">
@@ -49,13 +74,26 @@ export default async function AndersonPage() {
 
         <section className="service-rate-panel">
           <h2>Member Rate Details</h2>
-          <div className="service-rate-row"><span>Standard Rate</span><strong>Details coming soon</strong></div>
-          <div className="service-rate-row"><span>Investor&apos;s Pro Rate</span><strong className="service-blue">Details coming soon</strong></div>
+
           <div className="service-rate-row">
-            <span>Redeem</span>
-            <span className="service-pending">Member benefit details coming soon</span>
+            <span>Standard Rate</span>
+            <strong>$0 (Free)</strong>
           </div>
 
+          <div className="service-rate-row">
+            <span>Investor&apos;s Pro Rate</span>
+            <strong className="service-blue">FREE</strong>
+          </div>
+
+          <div className="service-rate-row">
+            <span>Discount applies to</span>
+            <strong>All Investor&apos;s Pro members</strong>
+          </div>
+
+          <div className="service-rate-row">
+            <span>Exclusions &amp; Restrictions</span>
+            <strong>None</strong>
+          </div>
         </section>
 
         <section className="service-contact">
@@ -64,7 +102,7 @@ export default async function AndersonPage() {
             <img src="/member-assets/anderson-patti.png" alt="Patti Peery" style={{ width: "200px", maxWidth: "100%", height: "200px", objectFit: "cover" }} />
             <div>
               <h3>Patti Peery</h3>
-              <p>Affiliate Program Manager</p><p><a href="tel:+18007064741">1-800-706-4741</a></p><p><a href="mailto:affiliates@andersonadvisors.com">affiliates@andersonadvisors.com</a></p>
+              <p>Affiliate Program Manager</p><p><a href="tel:+18007064741">1-800-706-4741</a></p>
               <a href="mailto:affiliates@andersonadvisors.com" className="service-contact-button">
                 CONNECT WITH PATTI
               </a>

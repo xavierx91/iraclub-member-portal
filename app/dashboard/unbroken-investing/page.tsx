@@ -42,21 +42,45 @@ export default async function UnbrokenInvestingPage() {
           className="service-intro"
           style={{ borderBottom: "4px solid #EA622F" }}
         >
-          <div>
-            <img
-              src="/member-assets/unbroken-investing.png"
-              alt="Unbroken Investing"
-              style={{
-                width: "220px",
-                maxWidth: "100%",
-                height: "auto",
-                objectFit: "contain"
-              }}
-            />
+          <div className="service-intro-main">
+            <div style={{
+              display: "flex",
+              flexDirection: "column",
+              alignItems: "flex-start",
+              flexShrink: 0
+            }}>
+              <img
+                src="/member-assets/unbroken-investing.png"
+                alt="Unbroken Investing"
+                style={{
+                  width: "145px",
+                  maxWidth: "100%",
+                  height: "auto",
+                  objectFit: "contain"
+                }}
+              />
 
-            <div className="service-pending">
-              Website link coming soon
+              <div style={{
+                marginTop: 16,
+                marginBottom: 16
+              }}>
+                <a
+                  href="https://UnbrokenInvesting.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{
+                    color: "#EA622F",
+                    fontWeight: 600
+                  }}
+                >
+                  UnbrokenInvesting.com
+                </a>
+              </div>
             </div>
+
+            <h1 style={{ color: "#EA622F" }}>
+              Save $960/Year on Premium Wealth-Building Membership
+            </h1>
           </div>
 
           <button className="service-outline-button" disabled>
@@ -83,49 +107,122 @@ export default async function UnbrokenInvestingPage() {
 
           <ul>
             <li>
-              Connect with experienced investors and business
-              owners to expand your network.
+              Get personalized 1-on-1 onboarding and a 90-day
+              wealth-building blueprint to help put your financial
+              goals into action.
             </li>
+
             <li>
-              Gain new perspectives on wealth-building strategies
-              and alternative investments.
+              Join a Wealth Advisor Circle of 8&ndash;10 investors
+              who meet twice monthly to share insights, address
+              challenges, and make more informed investing decisions.
             </li>
+
             <li>
-              Make more informed decisions through collaborative
-              discussions and shared experience.
+              Access private investment opportunities, connect with
+              fellow wealth builders, and attend quarterly live events
+              to expand your knowledge and network.
             </li>
           </ul>
         </section>
 
         <section
-          className="service-rate-panel"
+          className="service-rate-panel unbroken-rate-panel"
           style={{ borderTop: "4px solid #EA622F" }}
         >
-          <h2>Member Rate Details</h2>
+          <h2 style={{ color: "#EA622F" }}>
+            Member Rate Details
+          </h2>
 
           <div className="service-rate-row">
             <span>Standard Rate</span>
-            <strong>Details coming soon</strong>
+            <strong>$397/month</strong>
           </div>
 
           <div className="service-rate-row">
             <span>Investor&apos;s Pro Rate</span>
             <strong style={{ color: "#EA622F" }}>
-              Details coming soon
+              $317/month
             </strong>
           </div>
 
           <div className="service-rate-row">
+            <span>Discount applies to</span>
+            <strong>Standard Membership Price</strong>
+          </div>
+
+          <div className="service-rate-row">
             <span>Redeem</span>
-            <span className="service-pending">
-              Member benefit details coming soon
-            </span>
+
+            <div>
+              <a
+                href="https://partner.unbrokeninvesting.com/iraclub"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="service-contact-button"
+                style={{
+                  backgroundColor: "#111111",
+                  borderColor: "#111111",
+                  color: "#ffffff",
+                  borderRadius: 0,
+                  textAlign: "center",
+                  whiteSpace: "normal",
+                  maxWidth: "100%",
+                  boxSizing: "border-box"
+                }}
+              >
+                Access Standard Membership
+              </a>
+            </div>
           </div>
         </section>
 
         <section className="service-contact">
           <h2>Connect with Unbroken Investing</h2>
-          <p>Partner contact information coming soon.</p>
+
+          <div className="service-contact-inner">
+            <img
+              src="/member-assets/unbroken-steve-lawson.png"
+              alt="Steve Lawson"
+              style={{
+                width: "200px",
+                maxWidth: "100%",
+                height: "200px",
+                objectFit: "cover",
+                objectPosition: "center top"
+              }}
+            />
+
+            <div>
+              <h3>Steve Lawson</h3>
+
+              <p>Founder</p>
+
+              <p style={{
+                fontSize: "13px",
+                lineHeight: 1.6,
+                maxWidth: "420px",
+                marginBottom: 16
+              }}>
+                Best-Selling Author, 2026 Author of the Year in
+                Finance &amp; Money from the International Impact
+                Book Awards
+              </p>
+
+              <p>
+                <a href="tel:+13174466026">
+                  317-446-6026
+                </a>
+              </p>
+
+              <a
+                href="mailto:Steve@UnbrokenInvesting.com"
+                className="service-contact-button"
+              >
+                CONNECT WITH STEVE
+              </a>
+            </div>
+          </div>
         </section>
       </main>
     </div>
