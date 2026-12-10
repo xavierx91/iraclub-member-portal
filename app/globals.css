@@ -2968,14 +2968,14 @@ h1 {
 /* ALT BRIDGE GROUP BRANDING */
 
 .alt-bridge-page {
-    font-family: var(--alt-bridge-body), Arial, sans-serif;
+    font-family: "Open Sans", Arial, sans-serif;
     color: #1c1f24;
 }
 
 .alt-bridge-page h1,
 .alt-bridge-page h2,
 .alt-bridge-page h3 {
-    font-family: var(--alt-bridge-heading), Georgia, serif;
+    font-family: "Merriweather", Georgia, serif;
     font-weight: 700;
     color: #0b1f33;
 }

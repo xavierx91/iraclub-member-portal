@@ -1,19 +1,12 @@
 import { redirect } from "next/navigation";
 import Link from "next/link";
-import { Merriweather, Open_Sans } from "next/font/google";
+import "@fontsource/merriweather/latin-700.css";
+import "@fontsource/open-sans/latin-400.css";
+import "@fontsource/open-sans/latin-600.css";
+import "@fontsource/open-sans/latin-700.css";
 import { createClient } from "../../../lib/supabase/server";
 
-const headings = Merriweather({
-  subsets: ["latin"],
-  weight: "700",
-  variable: "--alt-bridge-heading"
-});
 
-const body = Open_Sans({
-  subsets: ["latin"],
-  weight: ["400", "600", "700"],
-  variable: "--alt-bridge-body"
-});
 
 export default async function AltBridgeGroupPage() {
   const supabase = await createClient();
@@ -32,7 +25,7 @@ export default async function AltBridgeGroupPage() {
   }
 
   return (
-    <div className={`pro-dashboard service-page alt-bridge-page ${headings.variable} ${body.variable}`}>
+    <div className="pro-dashboard service-page alt-bridge-page">
       <header className="service-header">
         <div className="pro-shell service-header-inner">
           <Link href="/dashboard" className="service-brand">
