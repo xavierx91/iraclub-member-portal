@@ -1,26 +1,33 @@
-.content-section {
+.service-overview {
   display: flex;
+  flex-direction: row;
   align-items: center;
   gap: 30px;
 }
 
-.text-content {
+.service-overview .text-content {
   flex: 1.5;
 }
 
-.video-content {
+.service-overview .video-content {
   flex: 1;
 }
 
-.video-content iframe {
+.service-overview .video-content iframe {
   width: 100%;
   aspect-ratio: 16 / 9;
   border: none;
+  display: block;
 }
 
-/* Stack text and video on smaller screens */
+/* Mobile layout */
 @media (max-width: 768px) {
-  .content-section {
+  .service-overview {
     flex-direction: column;
+  }
+
+  .service-overview .text-content,
+  .service-overview .video-content {
+    width: 100%;
   }
 }
