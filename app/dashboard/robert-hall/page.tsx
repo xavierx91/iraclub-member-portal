@@ -1,6 +1,7 @@
 import { redirect } from "next/navigation";
 import Link from "next/link";
 import { createClient } from "../../../lib/supabase/server";
+import "./page.css"
 
 export default async function RobertHallPage() {
   const supabase = await createClient();
@@ -84,7 +85,7 @@ export default async function RobertHallPage() {
           <div className="video-content">
             <iframe
               src="https://www.youtube.com/watch?v=UtfQ6pxQgEc"
-              title="YouTube video"
+              title="AIC Overview"
               allowFullScreen
             />
           </div>

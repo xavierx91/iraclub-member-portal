@@ -1,0 +1,26 @@
+.content-section {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.text-content {
+  flex: 1.5;
+}
+
+.video-content {
+  flex: 1;
+}
+
+.video-content iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: none;
+}
+
+/* Stack text and video on smaller screens */
+@media (max-width: 768px) {
+  .content-section {
+    flex-direction: column;
+  }
+}
