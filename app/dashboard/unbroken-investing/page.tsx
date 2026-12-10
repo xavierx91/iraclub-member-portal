@@ -79,7 +79,8 @@ export default async function UnbrokenInvestingPage() {
             </div>
 
             <h1 style={{ color: "#EA622F" }}>
-              Save $960/Year on Premium Wealth-Building Membership
+              Save $960/Year on Premium <br />
+              Wealth-Building Membership
             </h1>
           </div>
 

@@ -80,6 +80,15 @@ export default async function RobertHallPage() {
             detail, and helping clients navigate their tax needs
             with confidence.
           </p>
+
+          <div className="video-content">
+            <iframe
+              src="https://www.youtube.com/watch?v=UtfQ6pxQgEc"
+              title="YouTube video"
+              allowFullScreen
+            />
+          </div>
+
         </section>
 
         <section className="service-overview">
@@ -136,7 +145,7 @@ export default async function RobertHallPage() {
           <div className="service-contact-inner">
             <img
               src="/member-assets/robert-hall-stephen.png"
-              alt="Stephen Hal"
+              alt="Stephen Hall"
               style={{
                 width: "200px",
                 maxWidth: "100%",
@@ -147,12 +156,14 @@ export default async function RobertHallPage() {
             />
 
             <div>
-              <h3>Stephen Hal</h3>
+              <h3>Stephen Hall</h3>
 
               {/* Title and direct contact details pending */}
 
               <p className="service-pending">
-                Contact details coming soon.
+                President
+                Phone: 1(818) 242-4888
+                Email: roberthalltaxes@roberthalltaxes.com
               </p>
             </div>
           </div>
