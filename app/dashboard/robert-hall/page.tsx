@@ -1,7 +1,7 @@
 import { redirect } from "next/navigation";
 import Link from "next/link";
 import { createClient } from "../../../lib/supabase/server";
-import "./page.css"
+import "./page.css";
 
 export default async function RobertHallPage() {
   const supabase = await createClient();
@@ -69,18 +69,20 @@ export default async function RobertHallPage() {
         </section>
 
         <section className="service-overview">
-          <h2>Company Overview</h2>
+          <div className = "text-content">
+            <h2>Company Overview</h2>
 
-          <p>
-            Since 1971, Robert Hall &amp; Associates has provided
-            high-quality tax preparation and accounting services
-            to businesses and residents of California. Founded
-            by Robert Hall, who began preparing taxes for fellow
-            teachers out of his garage, the firm grew through a
-            commitment to personalized service, attention to
-            detail, and helping clients navigate their tax needs
-            with confidence.
-          </p>
+            <p>
+              Since 1971, Robert Hall &amp; Associates has provided
+              high-quality tax preparation and accounting services
+              to businesses and residents of California. Founded
+              by Robert Hall, who began preparing taxes for fellow
+              teachers out of his garage, the firm grew through a
+              commitment to personalized service, attention to
+              detail, and helping clients navigate their tax needs
+              with confidence.
+            </p>
+          </div>
 
           <div className="video-content">
             <iframe
