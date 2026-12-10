@@ -108,7 +108,14 @@ export default async function CapitalQuestPage() {
             subscription ($497/month reduced to free), for eligible IRA Club members in good
             standing whose eligibility is verified through the IRA Club portal.
           </p>
-          <p>Exclusions &amp; Restrictions — Details coming soon</p>
+          <p><a
+  href="/documents/capitalquest-exclusions-restrictions.pdf"
+  target="_blank"
+  rel="noopener noreferrer"
+  style={{ color: "inherit", textDecoration: "underline" }}
+>
+  Exclusions &amp; Restrictions
+</a></p>
         </div>
       </footer>
     </div>

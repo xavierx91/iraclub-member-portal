@@ -137,7 +137,22 @@ export default async function AltBridgeGroupPage() {
           <h2>Connect with Alt Bridge Group</h2>
 
           <div className="service-contact-inner">
-            {/* Justice Bowers headshot pending */}
+            <img
+              src="/images/justice-bowers.jpg"
+              alt="Justice Bowers - Real Estate Advisor"
+              width={180}
+              height={225}
+              style={{
+                width: "180px",
+                maxWidth: "100%",
+                height: "auto",
+                aspectRatio: "4 / 5",
+                objectFit: "cover",
+                objectPosition: "center top",
+                borderRadius: "8px",
+                flexShrink: 0,
+              }}
+            />
 
             <div>
               <h3>Justice Bowers</h3>
