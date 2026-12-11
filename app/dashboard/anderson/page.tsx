@@ -76,24 +76,26 @@ export default async function AndersonPage() {
           <h2>Member Rate Details</h2>
 
           <div className="service-rate-row">
-            <span>Standard Rate</span>
-            <strong>$0 (Free)</strong>
-          </div>
-
-          <div className="service-rate-row">
             <span>Investor&apos;s Pro Rate</span>
             <strong className="service-blue">FREE</strong>
           </div>
 
           <div className="service-rate-row">
-            <span>Discount applies to</span>
-            <strong>All Investor&apos;s Pro members</strong>
-          </div>
-
-          <div className="service-rate-row">
-            <span>Exclusions &amp; Restrictions</span>
+            <span>Redeem</span>
             <strong>None</strong>
+            {/*
+              <span>
+                {" "}
+                <a
+                  href="[link]"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                Redeem
+                </a>
+             */}
           </div>
+          
         </section>
 
         <section className="service-contact">

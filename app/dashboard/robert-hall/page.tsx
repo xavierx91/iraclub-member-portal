@@ -160,12 +160,12 @@ export default async function RobertHallPage() {
 
             <div>
               <h3>Stephen Hall</h3>
+              <h4>President</h4>
 
               {/* Title and direct contact details pending */}
 
               <p className="service-pending">
-                President
-                Phone: 1(818) 242-4888
+                Phone: 1(818) 242-4888<br></br>
                 Email: roberthalltaxes@roberthalltaxes.com
               </p>
             </div>
