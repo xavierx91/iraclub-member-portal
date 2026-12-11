@@ -166,7 +166,7 @@ export default async function RobertHallPage() {
 
               <p className="service-pending">
                 Phone: 1(818) 242-4888<br></br>
-                Email: roberthalltaxes@roberthalltaxes.com
+                Email: <a href="mailto:roberthalltaxes@roberthalltaxes.com" style={{color:'#0066cc'}}> roberthalltaxes@roberthalltaxes.com </a>
               </p>
             </div>
           </div>
